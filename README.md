@@ -89,7 +89,7 @@ Create one branch for `Task one` and a second branch for `Task two`
 ### Task one
 
 * create a table for products, with at least the fields: `name`, `code`, `internal_notes`
-* create a table for categories, with at least the fields: `cateogry`
+* create a table for categories, with at least the fields: `category`
 * seed the products table with arbitrary products
 * seed the categories table with arbitrary categories
 * create model classes for products and categories, allowing for a product to be associated to multiple categories, i.e. a product can have many categories, and a category can be associated with many products
